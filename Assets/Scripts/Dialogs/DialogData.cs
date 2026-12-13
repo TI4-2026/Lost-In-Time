@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-//[CreateAssetMenu(fileName = "DialogData", menuName = "Scriptable Objects/DialogData")]
+[CreateAssetMenu(fileName = "DialogData", menuName = "Scriptable Objects/DialogData")]
 public class DialogData : ScriptableObject
 {
     public Sprite profileImage;

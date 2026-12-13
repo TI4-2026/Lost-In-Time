@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e907af9597e67d44fb60d831988b8ae0, type: 3}
+  m_Name: LostInTime 4
+  m_EditorClassIdentifier: Assembly-CSharp::DialogData
+  profileImage: {fileID: 21300000, guid: a0d7e1ed53d40a8439443b27aeb0d7c6, type: 3}
+  title: "Mem\xF3ria de Stephen"
+  text: "N\xE3o s\xE3o apenas objetos que podem se perder, at\xE9 mesmo pessoas podem
+    ser engolidas pela mudan\xE7a no fluxo do tempo, no entanto..."
+  nextDialog:
+  - {fileID: 11400000, guid: 623cc97d11a6bb04fba1e7fa248db702, type: 2}
+  - {fileID: 11400000, guid: bece6b65d97c8b74a8b3c38b1894ef7c, type: 2}
