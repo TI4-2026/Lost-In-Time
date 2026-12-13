@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e907af9597e67d44fb60d831988b8ae0, type: 3}
+  m_Name: EcilaReward
+  m_EditorClassIdentifier: Assembly-CSharp::DialogData
+  profileImage: {fileID: 21300000, guid: 6efce3f43ae5bd04fbb653443a24a4cd, type: 3}
+  title: Ecila
+  text: "Parab\xE9ns, voc\xEA pegou todas as mem\xF3rias"
+  nextDialog:
+  - {fileID: 11400000, guid: fd9b4785d0e4f434ca6f5c4d7eee5a5f, type: 2}
+  - {fileID: 0}

@@ -20,6 +20,11 @@ public class Collectible : PlayerCollisionObject, ICollectible, ITimeAffectable
             return;
 
         CollectibleManager.RegisterCollectible(id, area);
+        EcilaDialog.ecilaDialog.keysCollected += 1;
+        if (EcilaDialog.ecilaDialog.keysCollected >= 6)
+        {
+            EcilaDialog.SetDialog(false);
+        }
 
         gameObject.SetActive(false);
     }

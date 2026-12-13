@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e907af9597e67d44fb60d831988b8ae0, type: 3}
+  m_Name: EcilaIntroduction 4
+  m_EditorClassIdentifier: Assembly-CSharp::DialogData
+  profileImage: {fileID: 21300000, guid: b6c270257313f7a40b346c9b3a83c95f, type: 3}
+  title: Ecila
+  text: "Voc\xEA queria uma sa\xEDda, certo? J\xE1 recriei a porta, voc\xEA pode
+    sair quando quiser, com seu dispositivo vai ser f\xE1cil a atravessar"
+  nextDialog:
+  - {fileID: 11400000, guid: 0ba3b2af670056146a8215ee9d74f568, type: 2}
+  - {fileID: 11400000, guid: ab5ed685fc285324f8f4e59ffb95414f, type: 2}

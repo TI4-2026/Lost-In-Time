@@ -5,8 +5,8 @@ using UnityEngine.UI;
 
 public class PlayerLife : MonoBehaviour
 {
-    [SerializeField] private float maxLife = 100f;
-    private float life;
+    public float maxLife = 100f;
+    public float life;
     public Image healthBar;
     public AudioClip impactSound;
     public AudioClip strikeSound;

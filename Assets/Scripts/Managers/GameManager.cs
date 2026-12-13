@@ -46,12 +46,17 @@ public class GameManager : MonoBehaviour
     private int keysCollected = 0;
     private int currentCheckpointPriority = 0;
     public bool IsRespawning { get; private set; }
+    public bool lifeEnchanced = false;
 
     public void OnSceneChange(Scene scene, LoadSceneMode mode)
     {
         if (scene.name == "Menu")
         {
             keysCollected = 0;
+        }
+        if (player != null && Hud != null&&lifeEnchanced)
+        {
+            IncreaseLife();
         }
     }
 
@@ -139,6 +144,15 @@ public class GameManager : MonoBehaviour
     public void SetExit(TransitionSceneTrigger exit)
     {
         exitLevel = exit;
+    }
+
+    public void IncreaseLife()
+    {
+        PlayerLife playerLife = player.GetComponent<PlayerLife>();
+        playerLife.maxLife = 150f;
+        playerLife.life = 150f;
+        Hud.healthBar.color = Color.gray;
+        Hud.FlashHealthBar(Color.gray, playerLife.life, playerLife.maxLife);
     }
     
     // --------------- Private Methods ---------------
