@@ -16,6 +16,7 @@ public class EcilaDialog : PlayerCollisionObject
     private void Start()
     {
         ecilaDialog = this;
+        MusicManager.instance.ChangeMusic(11);
     }
     public static void SetDialog(bool set)
     {
