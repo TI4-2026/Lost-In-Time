@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Guerra 1
   m_EditorClassIdentifier: Assembly-CSharp::DialogData
   profileImage: {fileID: 21300000, guid: a0d7e1ed53d40a8439443b27aeb0d7c6, type: 3}
-  title: "Mem\xF3ria de soldadp"
+  title: "Mem\xF3ria de soldado"
   text: "Ele sempre parece estar v\xE1rios passos a nossa frente e prever qualquer
     plano, n\xE3o importa o qu\xE3o louca seja nossa ideia"
   nextDialog:

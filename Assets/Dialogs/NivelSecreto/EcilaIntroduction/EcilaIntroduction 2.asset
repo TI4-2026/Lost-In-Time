@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogData
   profileImage: {fileID: 21300000, guid: d92935cc9f4101d4b8bd6421142ecb66, type: 3}
   title: Ecila
-  text: "Eu sou mais especial que aqueles drones, meu prop\xF3sito original era te
-    eliminar..."
+  text: "Eu sou mais especial que aqueles drones, meu prop\xF3sito original era sim
+    te eliminar"
   nextDialog:
   - {fileID: 11400000, guid: ab5ed685fc285324f8f4e59ffb95414f, type: 2}
   - {fileID: 11400000, guid: a634b7bf7948abf4c8abc3252a80a549, type: 2}

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Guerra 2
   m_EditorClassIdentifier: Assembly-CSharp::DialogData
   profileImage: {fileID: 21300000, guid: a0d7e1ed53d40a8439443b27aeb0d7c6, type: 3}
-  title: "Mem\xF3ria de soldadp"
+  title: "Mem\xF3ria de soldado"
   text: "Para piorar, usar tantas m\xE1quinas a vapor est\xE1 come\xE7ando a causar
     mal aos soldados..."
   nextDialog:
